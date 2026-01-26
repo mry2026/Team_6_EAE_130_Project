@@ -89,9 +89,9 @@ CPI    = 1.08                       # inflation/price index to convert base-year
 
 # Hourly labor rates ($/hr)
 # CERs scale "labor effort" and the hourly rate turns that effort into dollars.
-RENG  = 120                         # engineering labor rate ($/hr) (assumption)
-RTOOL = 110                         # tooling labor rate ($/hr) (assumption)
-RMFG  = 100                         # manufacturing labor rate ($/hr) (assumption)
+RENG  = 160.976                         # engineering labor rate ($/hr) (assumption)
+RTOOL = 174.958                         # tooling labor rate ($/hr) (assumption)
+RMFG  = 140.216                         # manufacturing labor rate ($/hr) (assumption)
 
 # Cost Estimating Relationships (CERs)
 # Cost ~ W^a * V^b * Q^c * (factors)
