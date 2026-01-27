@@ -15,7 +15,7 @@ W_payload = W_crew + W_avionics + W_externalstore
 print(f"Payload Weight (W_payload): {W_payload} lbm")
 
 # Flight Conditions
-L_D_max = 24     # assume this L/D based on wetted aspect ratio of 2.56 for this design 
+L_D_max = 24     # assume this L/D based on wetted aspect ratio of 2.56 for this design based on the 
 L_D = 0.94 * L_D_max
 R = 1000       # nmi
 E = 20 / 60    # hr
